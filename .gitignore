@@ -22,5 +22,7 @@ Main.pdf
 # Arquivos temporários de editores
 *.swp
 *~
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db

@@ -1,9 +1,9 @@
 # Trabalho Final de IA942
 
-**Autor:** Felipe Rezende Gardin (RA: 215766)
+**Autor:** Felipe Rezende Gardin (RA: 215766)  
 **Instituição:** Universidade Estadual de Campinas (UNICAMP),
-Faculdade de Engenharia Elétrica e de Computação (FEEC)
-**Disciplina:** IA942
+Faculdade de Engenharia Elétrica e de Computação (FEEC)  
+**Disciplina:** IA942  
 **Data:** Novembro de 2026
 
 ## Sobre este repositório
@@ -82,6 +82,8 @@ Também é possível usar o Overleaf:
 
 - Todos os arquivos `.tex` estão em UTF-8.
 - As referências em `Sections/References.bib` são exemplos e
-  devem ser revisadas pelo aluno.
-- Procure por `TODO` nos arquivos `.tex` para encontrar os
+  devem ser revisadas e substituídas antes da submissão.
+- Busque por `TODO` nos arquivos `.tex` para encontrar os
   pontos que ainda precisam ser escritos.
+- O BibTeX só inclui no PDF as entradas efetivamente citadas
+  com `\cite`; entradas não citadas são descartadas.

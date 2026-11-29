@@ -1,6 +1,7 @@
 % ---------------------------------
 \documentclass[12pt]{article}
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage{amsmath, amsthm, amssymb, amsfonts}
 \usepackage{thmtools}
 \usepackage{graphicx}
@@ -19,7 +20,6 @@
 \usepackage{cite}
 \usepackage{subfiles}
 \usepackage{tikz}
-\usepackage{pdfpages}
 
 \setstretch{1.2}
 \geometry{
@@ -63,6 +63,8 @@
 \section{Referências}
 
 \bibliographystyle{plain}
+% O babel define \refname como "Referências". Zerar o comando evita
+% que o título apareça duas vezes, já que ele foi escrito acima.
 \renewcommand{\refname}{}
 \vspace{-1.2cm}
 \bibliography{Sections/References}

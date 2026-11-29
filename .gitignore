@@ -1,0 +1,26 @@
+# Artefatos de compilação do LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.xdv
+Main.pdf
+
+# Arquivos temporários de editores
+*.swp
+*~
+.DS_Store
+Thumbs.db

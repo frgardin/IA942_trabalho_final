@@ -5,14 +5,53 @@
 % Parágrafos corridos, sem títulos de seção.
 % ---------------------------------
 
-A formação em Engenharia Elétrica ensina a tratar problemas como questões de física e de custo. Um circuito funciona ou não funciona, e a escolha entre duas soluções costuma ser decidida por números, o que faz o critério técnico parecer neutro. Essa maneira de pensar acompanha a trajetória de um desenvolvedor formado nessa área que hoje trabalha com \textit{backend} e lida diariamente com dados de usuários, como cadastros e históricos de uso. Por enquanto, esses dados servem a regras de negócio escritas à mão. É provável, porém, que em pouco tempo passem a alimentar modelos de inteligência artificial, e é esse futuro próximo que se avalia aqui, à luz do que a disciplina discutiu.
+A formação em Engenharia Elétrica ensina a tratar problemas como questões de física e de custo. 
+Um circuito funciona ou não funciona, e a escolha entre duas soluções costuma ser decidida por números, o que faz o critério técnico parecer neutro. 
+Esta maneira de pensar acompanha a trajetória de um desenvolvedor formado nessa área que hoje trabalha com \textit{backend} e lida diariamente com 
+dados de usuários, como cadastros e históricos de uso. Por enquanto, esses dados servem a regras de negócio escritas à mão. 
+É provável, porém, que em pouco tempo passem a alimentar modelos de inteligência artificial, e é esse futuro próximo que se avalia aqui, 
+à luz do que a disciplina discutiu.
 
-Entre os conceitos vistos no semestre, o de racismo algorítmico foi o que mais pesou nessa avaliação. A leitura de Tarcízio Silva mostra que sistemas automatizados podem reproduzir e ampliar discriminações sem que ninguém tenha escrito uma regra discriminatória. Junto dele veio a imagem da caixa preta: aceitar o racismo como algo natural impede de ver que ele foi construído historicamente, e um modelo tratado como caixa preta tem suas respostas aceitas sem que se pergunte de onde vêm os padrões que ele repete. Um modelo de aprendizado de máquina é ajustado para errar o mínimo possível sobre uma base de dados rotulados, de modo que aprende o que essa base contém. Se um grupo aparece pouco nos dados, o modelo tende a errar mais para esse grupo. Se os rótulos registram decisões enviesadas, o viés é aprendido como regra. Para quem trabalha no \textit{backend}, isso muda o ponto de vista sobre o problema. Costuma-se pensar na caixa preta como o próprio modelo, mas quem coleta e organiza os dados participa da sua construção, e o viés pode entrar no sistema muito antes do treinamento, numa tabela ou numa consulta escrita sem atenção a quem está representado nela.
+Entre os conceitos vistos no semestre, o de racismo algorítmico foi o que mais pesou nessa avaliação. 
+A leitura de Tarcízio Silva mostra que sistemas automatizados podem reproduzir e ampliar discriminações 
+sem que ninguém tenha escrito uma regra discriminatória. Junto dele veio a imagem da caixa preta: aceitar 
+o racismo como algo natural impede de ver que ele foi construído historicamente, e um modelo tratado como 
+caixa preta tem suas respostas aceitas sem que se pergunte de onde vêm os padrões que ele repete. 
+Um modelo de aprendizado de máquina é ajustado para errar o mínimo possível sobre uma base de dados rotulados, 
+de modo que aprende o que essa base contém. Se um grupo aparece pouco nos dados, o modelo tende a errar mais para esse grupo. 
+Se os rótulos registram decisões enviesadas, o viés é aprendido como regra. 
+Para quem trabalha no \textit{backend}, isso muda o ponto de vista sobre o problema. 
+Costuma-se pensar na caixa preta como o próprio modelo, mas quem coleta e organiza os dados participa da sua construção, 
+e o viés pode entrar no sistema muito antes do treinamento, 
+numa tabela ou numa consulta escrita sem atenção a quem está representado nela.
 
-Algumas medidas técnicas estão ao alcance desse profissional. Das abordagens de equidade algorítmica apresentadas em aula, o pré-processamento é a mais próxima do trabalho de \textit{backend}, porque atua sobre os dados antes que cheguem ao treinamento. Na prática, significa verificar como cada grupo está representado na base, procurar variáveis que funcionem como substitutas de atributos sensíveis e, quando um grupo estiver sub-representado, rebalancear a amostra ou injetar dados que corrijam a distribuição. Depois do treinamento, ainda é possível comparar o comportamento do modelo entre grupos e medir se as taxas de aprovação ou de erro se afastam umas das outras. Nenhuma dessas tarefas exige mais do que uma rotina cuidadosa de engenharia de dados.
+Algumas medidas técnicas estão ao alcance desse profissional. Das abordagens de equidade algorítmica apresentadas em aula, 
+o pré-processamento é a mais próxima do trabalho de \textit{backend}, porque atua sobre os dados antes que cheguem ao treinamento. 
+Na prática, significa verificar como cada grupo está representado na base, procurar variáveis que funcionem como substitutas de atributos sensíveis e, 
+quando um grupo estiver sub-representado, rebalancear a amostra ou injetar dados que corrijam a distribuição. 
+Depois do treinamento, ainda é possível comparar o comportamento do modelo entre grupos e medir se as taxas de aprovação ou de erro se afastam umas das outras. 
+Nenhuma dessas tarefas exige mais do que uma rotina cuidadosa de engenharia de dados.
 
-O problema começa quando essas medidas são tratadas como a solução inteira. Retirar da base um atributo como raça ou gênero deixa no lugar as variáveis que o substituem: em cidades marcadas pela segregação, o CEP diz bastante sobre renda e cor da pele. Rebalancear os dados também não corrige rótulos que registram decisões passadas. Se certos perfis foram bloqueados ou recusados com mais frequência no histórico, o modelo aprende que esse é o comportamento correto, e mais exemplos desses perfis só reforçam a mesma lição. Injetar dados, por sua vez, obriga a decidir quem representa quem e o que conta como uma distribuição justa, e essa decisão já é uma escolha de valores. No seminário sobre o texto de Tarcízio Silva, uma das perguntas era se as mudanças na concepção e na validação de uma tecnologia poderiam se limitar a uma solução exclusivamente técnica. No caso dos dados de usuários, a resposta é negativa, porque cada uma dessas decisões técnicas já pressupõe uma posição sobre o que é justo.
+O problema começa quando essas medidas são tratadas como a solução inteira. Retirar da base um atributo como raça ou gênero 
+deixa no lugar as variáveis que o substituem: em cidades marcadas pela segregação, o CEP diz bastante sobre renda e cor da pele. 
+Rebalancear os dados também não corrige rótulos que registram decisões passadas. Se certos perfis foram bloqueados ou recusados com 
+mais frequência no histórico, o modelo aprende que esse é o comportamento correto, e mais exemplos desses perfis só reforçam a mesma lição. 
+Injetar dados, por sua vez, obriga a decidir quem representa quem e o que conta como uma distribuição justa, e essa decisão já é uma escolha de valores. 
+No seminário sobre o texto de Tarcízio Silva, uma das perguntas era se as mudanças na concepção e na validação de uma tecnologia poderiam se 
+limitar a uma solução exclusivamente técnica. No caso dos dados de usuários, a resposta é negativa, porque cada uma dessas decisões técnicas 
+já pressupõe uma posição sobre o que é justo.
 
-A Engenharia Popular parte de outro lugar. Seus princípios pedem que toda solução técnica comece pelas perguntas ``para quem?'' e ``para quê?'' e reconhecem que as pessoas afetadas por um projeto têm conhecimentos que a equipe técnica não tem. Aplicado aos dados, isso significaria levar aos grupos representados numa base a discussão sobre o que conta como representação adequada, uma discussão que hoje fica restrita à equipe. Numa empresa, essa proposta encontra limites que o semestre não resolveu. As decisões sobre quais dados coletar e para que usá-los costumam vir das áreas de produto, de negócio ou do jurídico e chegam ao desenvolvedor já em forma de especificação. Os prazos das \textit{sprints} deixam pouco espaço para conversar com usuários, que quem trabalha no \textit{backend} quase nunca encontra. A ideia do engenheiro como facilitador de processos coletivos, que vem do princípio da autogestão, esbarra numa hierarquia que não depende dele. Alguma margem existe, ainda assim. É possível perguntar por que um campo é obrigatório ou apontar, numa revisão de código, uma variável que funciona como substituta de raça ou de renda. Propor que se colete apenas o necessário também está ao alcance e reduz o risco para os próprios usuários caso esses dados vazem.
+A Engenharia Popular parte de outro lugar. Seus princípios pedem que toda solução técnica comece pelas perguntas ``para quem?'' e ``para quê?'' 
+e reconhecem que as pessoas afetadas por um projeto têm conhecimentos que a equipe técnica não tem. Aplicado aos dados, isso significaria levar 
+aos grupos representados numa base a discussão sobre o que conta como representação adequada, uma discussão que hoje fica restrita à equipe. 
+Numa empresa, essa proposta encontra limites que o semestre não resolveu. As decisões sobre quais dados coletar e para que usá-los costumam vir 
+das áreas de produto, de negócio ou do jurídico e chegam ao desenvolvedor já em forma de especificação. Os prazos das \textit{sprints} deixam pouco
+ espaço para conversar com usuários, que quem trabalha no \textit{backend} quase nunca encontra. A ideia do engenheiro como facilitador de processos coletivos, 
+ que vem do princípio da autogestão, esbarra numa hierarquia que não depende dele. Alguma margem existe, ainda assim. É possível perguntar por que um campo 
+ é obrigatório ou apontar, numa revisão de código, uma variável que funciona como substituta de raça ou de renda. Propor que se colete apenas o necessário 
+ também está ao alcance e reduz o risco para os próprios usuários caso esses dados vazem.
 
-Em uma autoavaliação, cabe reconhecer que a rotina desse desenvolvedor continua a mesma por enquanto. Mudou o que ele passa a considerar parte do trabalho. A formação em Engenharia Elétrica ensinou a confiar em critérios técnicos como se fossem neutros, e o trabalho com dados mostra que escolher uma variável ou uma base de treinamento já favorece alguns grupos em relação a outros. Se os dados de usuários vierem mesmo a treinar modelos, o próximo passo é tratar cada uma dessas decisões como sociotécnica desde a modelagem do banco, antes que algum resultado errado precise ser corrigido.
+Em uma autoavaliação, cabe reconhecer que a rotina desse desenvolvedor continua a mesma por enquanto. Mudou o que ele passa a considerar parte do trabalho. 
+A formação em Engenharia Elétrica ensinou a confiar em critérios técnicos como se fossem neutros, e o trabalho com dados mostra que escolher uma variável ou 
+uma base de treinamento já favorece alguns grupos em relação a outros. Se os dados de usuários vierem mesmo a treinar modelos, o próximo passo é tratar cada 
+uma dessas decisões como sociotécnica desde a modelagem do banco, antes que algum resultado errado precise ser corrigido.

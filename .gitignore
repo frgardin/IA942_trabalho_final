@@ -26,3 +26,7 @@ Main.pdf
 .idea/
 .DS_Store
 Thumbs.db
+
+# Material das aulas (repositório público: não republicar os slides originais)
+docs/*.pdf
+docs/*.pptx
